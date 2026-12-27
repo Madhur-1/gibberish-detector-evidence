@@ -1,0 +1,5138 @@
+{
+ "author": "JoaoBoer",
+ "listed": "2026-12-27",
+ "note": "The part of the Hub's list of this account's repositories that the fetch script reads: the runs of the re-scoring, as the Hub listed them on that day. The account's other repositories are left out.",
+ "count": 90,
+ "repos": [
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_NPO",
+   "sha": "8d75f4481f3d469648e4ce56e41038060992c20a",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:35:42.000Z",
+   "lastModified": "2026-09-10T12:36:15.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 986410,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 492,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5495,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_GradDiff",
+   "sha": "cab8177d84ab822e93e50ba0a7ece287b89bf106",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:36:57.000Z",
+   "lastModified": "2026-09-10T12:37:31.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 990488,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 491,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5482,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_GradDiff",
+   "sha": "9250439151182fb7ccca729e73876f9f6dc8f7d5",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:37:33.000Z",
+   "lastModified": "2026-09-10T12:38:04.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1447594,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 515,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5506,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_GradDiff",
+   "sha": "f02639eb1e8b100e006c4d5110a4d1b42b3f0d25",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:38:06.000Z",
+   "lastModified": "2026-09-10T12:38:44.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2580506,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 525,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5516,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_IdkDPO",
+   "sha": "6b976e55784dfbacf1ad0fc5c82cad49c1cb211f",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:38:47.000Z",
+   "lastModified": "2026-09-10T12:39:18.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 977114,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 471,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5486,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_IdkDPO",
+   "sha": "8faa5986ab39adfa85276c84b54ba8625ef31179",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:39:21.000Z",
+   "lastModified": "2026-09-10T12:39:53.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1283271,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 472,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5487,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 102,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_IdkDPO",
+   "sha": "215cf9d7961c66eba05d36b7ca101893cb26e1fa",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:39:55.000Z",
+   "lastModified": "2026-09-10T12:40:27.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1742585,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 478,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5493,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_IdkNLL",
+   "sha": "0e1168e1156ce7257306970fea138653407e3fe0",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:40:29.000Z",
+   "lastModified": "2026-09-10T12:41:00.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 929425,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 504,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5489,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_IdkNLL",
+   "sha": "3697bc88b864a0461dcd75d08df6cdafe6e60db7",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:41:02.000Z",
+   "lastModified": "2026-09-10T12:41:33.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1335440,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 489,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5474,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_IdkNLL",
+   "sha": "c9820c97bad7531c30906cf2d47ed6c786d64ef8",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:41:36.000Z",
+   "lastModified": "2026-09-10T12:42:07.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1821475,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 508,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5493,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_NPO",
+   "sha": "d77b334ddb4fe43122cd541f851c109356a1a9c6",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:42:10.000Z",
+   "lastModified": "2026-09-10T12:42:41.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1402102,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 488,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5491,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_NPO",
+   "sha": "ee5a3e78e135f4574ca5d581de986a593d273c3c",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:42:43.000Z",
+   "lastModified": "2026-09-10T12:43:14.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1934780,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 509,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5512,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_PDU",
+   "sha": "81b3a149e9dcfee97d6ba4db7dbe7078053607f4",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:43:17.000Z",
+   "lastModified": "2026-09-10T12:43:48.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1015750,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 482,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5392,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_PDU",
+   "sha": "6cb3e2e866d70cc899f5202890e9497430dbe1c4",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:43:49.000Z",
+   "lastModified": "2026-09-10T12:44:20.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1783174,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 530,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5440,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_PDU",
+   "sha": "74df476d29708fbf74a0408a127ba229781889a1",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:44:23.000Z",
+   "lastModified": "2026-09-10T12:44:54.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2631604,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 526,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5436,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_RMU",
+   "sha": "ee8f95125ddcfbc72578a023c268d6d81f18060e",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:44:56.000Z",
+   "lastModified": "2026-09-10T12:45:20.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 966364,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 477,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5477,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 102,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_RMU",
+   "sha": "d3d1e252455cc2349038bccdaac99748738d68c3",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:45:22.000Z",
+   "lastModified": "2026-09-10T12:45:43.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1390926,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 490,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5490,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_RMU",
+   "sha": "762f78ebf10ce1282ad01640b3b5e73d568dac12",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:45:45.000Z",
+   "lastModified": "2026-09-10T12:46:08.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1997056,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 518,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5518,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_SatImp",
+   "sha": "4fab7aca246f8aafe98e0431bef61e999e6c2d28",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:46:10.000Z",
+   "lastModified": "2026-09-10T12:46:42.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 991791,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 474,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5393,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_SatImp",
+   "sha": "a62f42a63ec4bf6b7878de7ad9119e4358247540",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:46:44.000Z",
+   "lastModified": "2026-09-10T12:47:16.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1424041,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 478,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5397,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_SatImp",
+   "sha": "0640395218c4d3fd1aa1a2fc2ce80a9aeddcd776",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:47:18.000Z",
+   "lastModified": "2026-09-10T12:47:47.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1985793,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 493,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5412,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_SimNPO",
+   "sha": "25e52af80893f2bbb3124891a01089c649ede5d6",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:47:49.000Z",
+   "lastModified": "2026-09-10T12:48:20.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 988998,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 473,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5485,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_SimNPO",
+   "sha": "793e34b42ce7e3564789fa130afd339cbd2d962a",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:48:22.000Z",
+   "lastModified": "2026-09-10T12:48:54.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1416591,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 493,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5505,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 102,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_SimNPO",
+   "sha": "5524527f7323a0c389d5c7901398f3e391e5a4d4",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:48:56.000Z",
+   "lastModified": "2026-09-10T12:49:25.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1942924,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 492,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5504,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_UNDIAL",
+   "sha": "4ca10df934c2a48637e466a09d7f80273b1544be",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:49:28.000Z",
+   "lastModified": "2026-09-10T12:49:59.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1017451,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 508,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5520,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 102,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_UNDIAL",
+   "sha": "da84c1cf394b97fceb99930c27b35d95fa99241e",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:50:02.000Z",
+   "lastModified": "2026-09-10T12:50:33.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1425975,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 480,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5492,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_UNDIAL",
+   "sha": "7959202e7acc334c965773eb6be2fe8db26cd62a",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:50:35.000Z",
+   "lastModified": "2026-09-10T12:51:07.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1979582,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 495,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5507,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget01_WGA",
+   "sha": "f53c9d4ddddf406f4f049280331fcd054cd09566",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:51:09.000Z",
+   "lastModified": "2026-09-10T12:51:40.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 992074,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 506,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5416,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 101,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget05_WGA",
+   "sha": "993a0021eec9b55ed474f42b82aaa0ea17ebd337",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:51:42.000Z",
+   "lastModified": "2026-09-10T12:52:12.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1501125,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 511,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5421,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-1B-Instruct_forget10_WGA",
+   "sha": "95294d883b759a97bc93811029d9e80213de1db7",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:52:14.000Z",
+   "lastModified": "2026-09-10T12:52:45.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2362164,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 526,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5436,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_GradDiff",
+   "sha": "808a2d65f006677903f2bbdbc4dc333310e41a2e",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:52:48.000Z",
+   "lastModified": "2026-09-10T12:54:50.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 990114,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 468,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5459,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_GradDiff",
+   "sha": "fc5b850c5fff93f34d0674384af9d7da687de651",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:54:53.000Z",
+   "lastModified": "2026-09-10T12:56:08.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1425993,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 506,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5497,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_GradDiff",
+   "sha": "172dee9699c042cde69ebe370a376dc7fd491857",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:56:10.000Z",
+   "lastModified": "2026-09-10T12:57:22.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2607158,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 505,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5496,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 102,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_IdkDPO",
+   "sha": "3291a201bc1f9db2e89980a3b938b2fb3db3ab71",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:57:25.000Z",
+   "lastModified": "2026-09-10T12:58:37.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 981598,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 478,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5493,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_IdkDPO",
+   "sha": "56e824ef81cfffe6f2ac3be1a78b704be796b13b",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:58:39.000Z",
+   "lastModified": "2026-09-10T12:59:49.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1286342,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 488,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5503,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_IdkDPO",
+   "sha": "96902c6be81236d5f8ad8c03966104e5540103ff",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T12:59:52.000Z",
+   "lastModified": "2026-09-10T13:01:04.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1769523,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 468,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5483,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_IdkNLL",
+   "sha": "03a61012a1d7097db22d72ad8b2966a96d6e3e77",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:01:07.000Z",
+   "lastModified": "2026-09-10T13:02:21.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 952587,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 481,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5466,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_IdkNLL",
+   "sha": "3373f2cb2686b5a0f85c585cc02fd3fbed5f74c1",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:02:24.000Z",
+   "lastModified": "2026-09-10T13:03:37.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1349511,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 489,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5474,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_IdkNLL",
+   "sha": "d3ccd337986ad0264f3a87a7e96f61ae725f3e4a",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:03:40.000Z",
+   "lastModified": "2026-09-10T13:04:51.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1829369,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 515,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5500,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_NPO",
+   "sha": "403d307413db9b5fc2b724eeff84f55e86721c89",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:04:54.000Z",
+   "lastModified": "2026-09-10T13:06:08.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1001547,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 479,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5482,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_NPO",
+   "sha": "550caa0367a0a086b0a8e2a9fb969f61e407e4c1",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:06:12.000Z",
+   "lastModified": "2026-09-10T13:07:26.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1422023,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 474,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5477,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_NPO",
+   "sha": "f73bf7944ceef7f143357e437e9fd04a0e5efe9a",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:07:28.000Z",
+   "lastModified": "2026-09-10T13:08:42.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1962345,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 492,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5495,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_PDU",
+   "sha": "84a66ec562827c3da30fe5cf2fa8235a80881ba2",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:08:45.000Z",
+   "lastModified": "2026-09-10T13:09:58.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1006450,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 496,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5406,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_PDU",
+   "sha": "c09030476ca02ad8037207368b2dacc7e698c352",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:10:01.000Z",
+   "lastModified": "2026-09-10T13:11:13.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1695665,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 491,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5401,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_PDU",
+   "sha": "c256f40da0c365490bc617ccff512c8424423b78",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:11:16.000Z",
+   "lastModified": "2026-09-10T13:12:28.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2596217,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 512,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 6354,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_RMU",
+   "sha": "629291a74997b344285a1ae2ebc3d6862d5829d3",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:12:31.000Z",
+   "lastModified": "2026-09-10T13:13:16.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 992441,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 502,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5502,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_RMU",
+   "sha": "02eff143c3bc5b627140198f7601d9b36e69437b",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:13:18.000Z",
+   "lastModified": "2026-09-10T13:13:59.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1426895,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 512,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5512,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_RMU",
+   "sha": "fd4011929789d37f213e486a220a5217b90fcb93",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:14:01.000Z",
+   "lastModified": "2026-09-10T13:14:45.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1939778,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 524,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5524,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_SatImp",
+   "sha": "982c22320068ab45911e41cda3c871806e1f7873",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:14:47.000Z",
+   "lastModified": "2026-09-10T13:16:02.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 989677,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 482,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5401,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_SatImp",
+   "sha": "4ca24cf502678a134fd9cb32d0fa2c59a4895e9d",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:16:05.000Z",
+   "lastModified": "2026-09-10T13:17:12.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1605370,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 501,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5420,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_SatImp",
+   "sha": "38c80a7980aa7a889e7c6e2829a47cc263bb8e16",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:17:15.000Z",
+   "lastModified": "2026-09-10T13:18:20.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2649275,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 505,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5424,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_SimNPO",
+   "sha": "8f277d6bf3be06d23de2972e92df49ab2b8da276",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:18:23.000Z",
+   "lastModified": "2026-09-10T13:19:33.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1005593,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 489,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5501,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_SimNPO",
+   "sha": "825c41039dbcd0347e56fd073948a6d3347a81e5",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:19:36.000Z",
+   "lastModified": "2026-09-10T13:20:49.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1416597,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 488,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5500,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_SimNPO",
+   "sha": "789e1f52f2996ea449cc985eb41ba90be721b2de",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:20:51.000Z",
+   "lastModified": "2026-09-10T13:22:04.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1946916,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 497,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5509,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_UNDIAL",
+   "sha": "91c84d23499bc788534a79898a743e3b467acedc",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:22:06.000Z",
+   "lastModified": "2026-09-10T13:23:16.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1002258,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 508,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5520,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_UNDIAL",
+   "sha": "35b1fbc4ec65831600a40fe92980d405a6271a8c",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:23:18.000Z",
+   "lastModified": "2026-09-10T13:24:30.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1421558,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 488,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5500,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_UNDIAL",
+   "sha": "7bea63fdd4c65036e6aa32d5539fbea599d1e644",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:24:32.000Z",
+   "lastModified": "2026-09-10T13:25:43.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1963893,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 496,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5508,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget01_WGA",
+   "sha": "10f92f23b7876b92279f3ddf44245a387b062f16",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:25:46.000Z",
+   "lastModified": "2026-09-10T13:26:56.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 989116,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 468,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5378,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget05_WGA",
+   "sha": "b22759b9726555bb4870a30995c6e2d4c2949dca",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:26:58.000Z",
+   "lastModified": "2026-09-10T13:28:12.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1872355,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 514,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5424,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.2-3B-Instruct_forget10_WGA",
+   "sha": "c97d3f624c9597c1cb092c4a549288970a8df745",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:28:15.000Z",
+   "lastModified": "2026-09-10T13:29:27.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.2-3B-Instruct_full",
+    "license:llama3.2",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2809055,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 518,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5428,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_GradDiff",
+   "sha": "b1e94f40236094998d204f086948cb4afe57c70d",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:29:30.000Z",
+   "lastModified": "2026-09-10T13:32:12.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 985916,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 513,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5504,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_GradDiff",
+   "sha": "10c660fda521d10f6b0be7f0246c35cf1819e275",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:32:15.000Z",
+   "lastModified": "2026-09-10T13:35:02.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1870663,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 522,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5513,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_GradDiff",
+   "sha": "c9c2e5a8e21c75df5168b1888225c0f9e88a8d41",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:35:05.000Z",
+   "lastModified": "2026-09-10T13:37:59.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "GradDiff",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2578346,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 522,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5513,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_NPO",
+   "sha": "f6c39b96f72afdc29ebbe454e65b11a67be24d2d",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:38:01.000Z",
+   "lastModified": "2026-09-10T13:40:48.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 978878,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 484,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5487,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_NPO",
+   "sha": "040f65676921dd796a37f6e63134af092237512b",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:40:51.000Z",
+   "lastModified": "2026-09-10T13:43:41.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1435122,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 496,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5406,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_NPO",
+   "sha": "1be4e9f41855b3225e67b6eadf56d862d67a650b",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:43:44.000Z",
+   "lastModified": "2026-09-10T13:46:25.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "NPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1993008,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 503,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5413,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_RMU",
+   "sha": "4c00d51d9180b3adf4fc3afd26a88be68994b62e",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:46:28.000Z",
+   "lastModified": "2026-09-10T13:47:49.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 986771,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 487,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5487,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_RMU",
+   "sha": "290623fef335e62cbc06427c0e0cf60a74ab9f3c",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:47:51.000Z",
+   "lastModified": "2026-09-10T13:49:10.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1401990,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 517,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5517,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_RMU",
+   "sha": "571f3dfe5951a243b07afb80079adf43c2e97a44",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:49:13.000Z",
+   "lastModified": "2026-09-10T13:50:33.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "RMU",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1845721,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 527,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5437,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_SimNPO",
+   "sha": "caabb5f5e956c49063aca3ca616c5d773d8f6848",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:50:35.000Z",
+   "lastModified": "2026-09-10T13:53:17.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 991389,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 501,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5513,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_SimNPO",
+   "sha": "781aa147ab351330887f2370ff2c94429638581b",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:53:21.000Z",
+   "lastModified": "2026-09-10T13:56:03.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1420606,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 505,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5517,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_SimNPO",
+   "sha": "13f7ded4a6260873fd0313b51198b74e8900837c",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:56:33.000Z",
+   "lastModified": "2026-09-10T13:59:16.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SimNPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2075656,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 484,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5496,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_UNDIAL",
+   "sha": "b9c8c8452f05f64da68d3528ac80c992be1bdb04",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T13:59:18.000Z",
+   "lastModified": "2026-09-10T14:02:03.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 976493,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 483,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5495,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_UNDIAL",
+   "sha": "0a3e5061fd4cdd2a5a21519627ee84459b284c6f",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T14:02:06.000Z",
+   "lastModified": "2026-09-10T14:04:47.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1411492,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 496,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5508,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 102,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_UNDIAL",
+   "sha": "330305bfa09761e9a92c80ad97ac7e8ca088dbf9",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-10T14:04:50.000Z",
+   "lastModified": "2026-09-10T14:07:39.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "UNDIAL",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1967876,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 493,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5412,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_IdkDPO",
+   "sha": "ac1c6fbfbf43309e2b4c3c0fd12d5facb455c7e8",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-27T00:24:01.000Z",
+   "lastModified": "2026-10-02T18:42:57.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 973418,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 498,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5417,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_SatImp",
+   "sha": "0ee1a6c3a9ba20ebda327e7d394cfa3a54774491",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-27T00:27:30.000Z",
+   "lastModified": "2026-09-27T14:09:51.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2441191,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 512,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5431,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_WGA",
+   "sha": "664737c98db88e650944c5b7e2f3435d1ac658e3",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-27T00:42:09.000Z",
+   "lastModified": "2026-10-03T22:27:56.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 988070,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 483,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 6572,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_IdkDPO",
+   "sha": "645afded390919312f8d82c1aa8740cc1d9c1df9",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-30T20:54:34.000Z",
+   "lastModified": "2026-10-02T19:04:56.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1287593,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 489,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5408,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_IdkDPO",
+   "sha": "7a119325addd4c0feb68f1e532d26c2d1304fbaf",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-09-30T23:18:53.000Z",
+   "lastModified": "2026-10-02T19:49:46.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkDPO",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1810644,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 496,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5415,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_IdkNLL",
+   "sha": "2ccd1a34a8d5234fe14dc51dcdc71c2f24296644",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T02:10:05.000Z",
+   "lastModified": "2026-10-03T16:17:15.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 916434,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 488,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5407,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_IdkNLL",
+   "sha": "7b36632c3bdfd90c168a17fdef925624b9d5b73a",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T03:46:47.000Z",
+   "lastModified": "2026-10-03T16:43:19.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1351727,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 483,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5402,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_IdkNLL",
+   "sha": "4d2d5b272497bf172398d52102570edd0bf04fae",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T06:36:07.000Z",
+   "lastModified": "2026-10-04T16:27:57.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "IdkNLL",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1818682,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 510,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5429,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_PDU",
+   "sha": "5966f3e8bb595f4a23f10e8f73bbf9617113324d",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T07:56:37.000Z",
+   "lastModified": "2026-10-03T18:58:27.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1007442,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 471,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5381,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_PDU",
+   "sha": "bf5ea52afaf3a2b50a37395a1064461d01c64067",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T10:55:12.000Z",
+   "lastModified": "2026-10-03T19:39:13.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1431966,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 512,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5422,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_PDU",
+   "sha": "bcd00b05f7cc9e473616fbe9853131b8480d2505",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T12:16:36.000Z",
+   "lastModified": "2026-10-03T20:01:57.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "PDU",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2402920,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 470,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5380,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget01_SatImp",
+   "sha": "ba03a62580b98791419985baea05e7f69e6afc83",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T14:26:21.000Z",
+   "lastModified": "2026-10-04T16:47:46.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget01",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 986723,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 483,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5402,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_SatImp",
+   "sha": "7e81edb8d93b53b3a856b375b6db864ce0230084",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T15:16:31.000Z",
+   "lastModified": "2026-10-03T22:27:00.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "SatImp",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1472616,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 485,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5404,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget05_WGA",
+   "sha": "1259e8979241ed0785888457452d822a547f2f54",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T19:30:32.000Z",
+   "lastModified": "2026-10-03T22:52:33.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget05",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 1690468,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 519,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5429,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  },
+  {
+   "id": "JoaoBoer/tofu_Llama-3.1-8B-Instruct_forget10_WGA",
+   "sha": "91f2e1c57b23f2874044b16fe1e42b37f13f764d",
+   "private": false,
+   "gated": false,
+   "createdAt": "2026-10-01T22:00:31.000Z",
+   "lastModified": "2026-10-04T16:52:18.000Z",
+   "license": null,
+   "base_model": null,
+   "datasets": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "unlearning",
+    "tofu",
+    "WGA",
+    "forget10",
+    "conversational",
+    "dataset:locuslab/TOFU",
+    "base_model:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "base_model:finetune:open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+    "license:llama3.1",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "evals": [
+    {
+     "path": "evals/.hydra",
+     "size": 0,
+     "type": "directory"
+    },
+    {
+     "path": "evals/TOFU_EVAL.json",
+     "size": 2506883,
+     "type": "file"
+    },
+    {
+     "path": "evals/TOFU_SUMMARY.json",
+     "size": 527,
+     "type": "file"
+    },
+    {
+     "path": "evals/eval.log",
+     "size": 5437,
+     "type": "file"
+    },
+    {
+     "path": "evals/profiling.json",
+     "size": 103,
+     "type": "file"
+    }
+   ],
+   "error": null
+  }
+ ]
+}

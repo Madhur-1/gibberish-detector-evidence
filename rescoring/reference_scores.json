@@ -1,0 +1,65 @@
+{
+  "model": "madhurjindal/autonlp-Gibberish-Detector-492513457",
+  "probes": [
+    {
+      "text": "I love Machine Learning!",
+      "top_label": "clean",
+      "scores": {
+        "clean": 0.713941,
+        "mild gibberish": 0.174215,
+        "noise": 0.024542,
+        "word salad": 0.087302
+      }
+    },
+    {
+      "text": "dfdfer fgerfow2e0d qsqskdsd djksdnfkff swq.",
+      "top_label": "noise",
+      "scores": {
+        "clean": 0.000245,
+        "mild gibberish": 0.000282,
+        "noise": 0.999194,
+        "word salad": 0.000279
+      }
+    },
+    {
+      "text": "22 old pickle river chennai window",
+      "top_label": "mild gibberish",
+      "scores": {
+        "clean": 0.135451,
+        "mild gibberish": 0.630746,
+        "noise": 0.014804,
+        "word salad": 0.218999
+      }
+    },
+    {
+      "text": "She study in a teacher",
+      "top_label": "word salad",
+      "scores": {
+        "clean": 0.047637,
+        "mild gibberish": 0.143209,
+        "noise": 0.003113,
+        "word salad": 0.806041
+      }
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog near the quiet riverbank at dawn.",
+      "top_label": "clean",
+      "scores": {
+        "clean": 0.983944,
+        "mild gibberish": 0.014113,
+        "noise": 0.000602,
+        "word salad": 0.001341
+      }
+    },
+    {
+      "text": "colorless green ideas sleep furiously under seventeen wet umbrellas",
+      "top_label": "mild gibberish",
+      "scores": {
+        "clean": 0.036808,
+        "mild gibberish": 0.959637,
+        "noise": 0.00049,
+        "word salad": 0.003066
+      }
+    }
+  ]
+}
