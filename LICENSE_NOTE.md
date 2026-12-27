@@ -16,7 +16,7 @@ Quoted passages belong to their authors and publishers. The licence above does n
 
 ## The code
 
-Licence: MIT. The file `LICENSE` holds its text. It covers the code of this collection: the files in `scoring/` and the code in `rescoring/`.
+Licence: MIT. The file `LICENSE` holds its text. It covers the code of this collection: `test_count_again.py`, the files in `scoring/` and the code in `rescoring/`.
 
 ## The re-scoring files
 

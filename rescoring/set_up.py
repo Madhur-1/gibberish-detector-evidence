@@ -2,7 +2,7 @@
 """Lay out a work folder for the re-scoring scripts, or check a run made in it.
 
     python3 -I set_up.py WORK                copy the shipped files into the new folder WORK
-    ... check_results.py | python3 -I set_up.py WORK --count
+    (... check_results.py || test "$?" -eq 1) | python3 -I set_up.py WORK --count
                                              read what the experiment's second count
                                              printed, and say whether that is a pass
     python3 -I set_up.py WORK --check-fetch  after every fetch: are the fetched files the
@@ -33,10 +33,11 @@ folder layout, so the first command builds that layout twice inside WORK:
 
 A fresh run starts with no manifest, no scores and no results: the fetch
 records each file once, and nothing shipped can pass for a result of the run.
-The fetch script uses a file again when its own record names it, without a
-look at its SHA-256. So --check-fetch must follow every fetch: it compares
-every file with the shipped manifest, and when a file is missing, changed or
-recorded twice it takes that record out, so that the next fetch gets the file
+The fetch script reuses a file that is there when its own record names it,
+without a look at its SHA-256. So --check-fetch must follow every fetch: it
+compares every file with the shipped manifest, and when that check fails it
+takes out of the fetch's record the surplus entries and the entries for
+missing or changed files, so that the next fetch gets those files
 again. A record that cannot be read, as after a fetch that was stopped while
 it wrote the record, is moved aside, and the next fetch gets every file again.
 The score that a run's log records for each answer is not shipped. In
@@ -617,8 +618,11 @@ def main(argv):
         written = lay_out(HERE, folders[0])
         work = resolved(folders[0])
         print("wrote %d files into %s" % (written, work))
-        # Quoted for a shell, so that the line can be pasted when a path holds a space.
-        print("count again:  python3 -I -B %s | python3 -I %s %s --count"
+        # Quoted for a shell, so that the line can be pasted when a path holds a space. The
+        # count ends with exit code 1 by design, because two lines are left open. The
+        # brackets turn that 1 into 0, so that the line ends with the verdict's own exit
+        # code also in a shell that fails a pipe when one part of it fails.
+        print("count again:  (python3 -I -B %s || test \"$?\" -eq 1) | python3 -I %s %s --count"
               % (shlex.quote(os.path.join(work, "count", SCRIPTS, "check_results.py")),
                  shlex.quote(os.path.join(HERE, "set_up.py")), shlex.quote(work)))
         return 0
@@ -646,8 +650,8 @@ def main(argv):
                              "then run the fetch and this check again")
             else:
                 lines.append("NOT a fetch to go on with. " + (
-                    "%d records of files that are missing, changed or recorded twice were "
-                    "taken out of the fetch's own record: run the fetch again, then this "
+                    "%d entries were taken out of the fetch's own record, the surplus ones "
+                    "and those for missing or changed files: run the fetch again, then this "
                     "check again" % gone if gone else
                     "See the lines above. If files are missing, run the fetch, then this "
                     "check again"))

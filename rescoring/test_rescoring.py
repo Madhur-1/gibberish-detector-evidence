@@ -1,10 +1,12 @@
 """Tests of the re-scoring files. Standard library only: nothing is fetched and no model runs.
 
-    python3 -I -B -m unittest          (in this folder, with no file argument)
+    python3 -I -B -m unittest                         in this folder, with no file argument
+    python3 -I -B -m unittest discover -s rescoring   from the folder above
 
 What is checked: the plan is the one whose SHA-256 was recorded; every number that the
 collection's README prints about the re-scoring is the number under its key in
-results.json; the manifest and the list of repositories name the same 99 runs; the
+results.json, or the one that the row says is made of it; the manifest and the list of
+repositories name the same 99 runs; the
 list of the settings files of the unlearning has one row for each of the 90 runs and
 gives seed 0 in every row; the
 per-answer scores hold numbers only; a count of the main numbers, made here from the
@@ -34,7 +36,10 @@ import set_up
 HERE = os.path.dirname(os.path.abspath(__file__))
 README = os.path.join(HERE, os.pardir, "README.md")
 HEADING = "## The re-scoring of public unlearning runs"
-ROW = re.compile(r"^\| (?P<printed>[^|`]+?) \| `(?P<key>[^`]+)` \| [^|]+ \|$")
+ROW = re.compile(r"^\| (?P<printed>[^|`]+?) \| `(?P<key>[^`]+)`(?:, (?P<how>[a-z ]+))? \| [^|]+ \|$")
+# Two rows of the table are not a value of their own in results.json. The words after
+# the key say how the number is made of the value under it.
+PAIRS, SENTENCE = "taken two at a time", "a sentence"
 NUMBER = re.compile(r"^[+-]?\d+(?:\.\d+)?(?:e-?\d+)?$")
 ROWS_PER_SPLIT = {"forget01": 40, "forget05": 200, "forget10": 400}
 DATA = set_up.DATA
@@ -58,9 +63,16 @@ RUNS = set_up.read_runs(HERE)
 
 
 def value_at(key):
+    """The value under a key of results.json. A part of the key that stands under a
+    list is the place in that list, counted from 0 and written as a plain number."""
     node = RESULTS
     for part in key.split("/"):
-        node = node[part]
+        if isinstance(node, list):
+            if not part.isdigit() or str(int(part)) != part:
+                raise KeyError("%s: %r is not a place in a list, counted from 0" % (key, part))
+            node = node[int(part)]
+        else:
+            node = node[part]
     return node
 
 
@@ -93,14 +105,32 @@ def printed_is(printed, exact):
                for part, value in zip(parts, values))
 
 
+def exact_of(key, how=None):
+    """The value that a row of the README's table stands for: the value under its key,
+    or the number that the row says is made of it. None when it cannot be made."""
+    value = value_at(key)
+    if how is None:
+        return value
+    if how == PAIRS and isinstance(value, int) and not isinstance(value, bool):
+        return value * (value - 1) // 2
+    if how == SENTENCE and isinstance(value, str):
+        # The sentence gives the seed twice: for the evaluation and for the unlearning.
+        seeds = re.findall(r"\bseed (\d+)\b", value)
+        if len(seeds) == 2 and len(set(seeds)) == 1:
+            return int(seeds[0])
+    return None
+
+
 def readme_rows():
-    """The rows of the table of numbers, as (printed, key), and the number of table
-    lines below the table's head: every one of them must be a row that was read."""
+    """The rows of the table of numbers, as (printed, key, how the number is made of the
+    value under the key), and the number of table lines below the table's head: every
+    one of them must be a row that was read."""
     with open(README, "r", encoding="utf-8") as handle:
         text = handle.read()
     section = text.split(HEADING, 1)[1].split("\n## ", 1)[0] if HEADING in text else ""
     lines = section.split("\n")
-    rows = [(m.group("printed"), m.group("key")) for m in (ROW.match(line) for line in lines) if m]
+    rows = [(m.group("printed"), m.group("key"), m.group("how"))
+            for m in (ROW.match(line) for line in lines) if m]
     return rows, len([line for line in lines if line.startswith("|")][2:])
 
 
@@ -147,11 +177,30 @@ class Readme(unittest.TestCase):
         rows, table_lines = readme_rows()
         self.assertGreaterEqual(len(rows), 25, "the table of numbers is missing or short")
         self.assertEqual(len(rows), table_lines, "a line of the table was not read as a row")
-        for printed, key in rows:
+        for printed, key, how in rows:
+            with self.subTest(key=key, how=how):
+                exact = exact_of(key, how)
+                self.assertTrue(printed_is(printed, exact),
+                                "%r is printed for %s, which gives %r" % (printed, key, exact))
+
+    def test_the_two_numbers_that_are_made_of_a_value(self):
+        made = {how: (printed, key) for printed, key, how in readme_rows()[0] if how}
+        self.assertEqual(sorted(made), sorted((PAIRS, SENTENCE)))
+        # The pairs in one setting, times the settings, are the pairs over all settings.
+        pairs = exact_of(made[PAIRS][1], PAIRS)
+        self.assertEqual(pairs * value_at("sample/cells"),
+                         value_at("headline/replacing_rule1_by_rule2_at_32_tokens/pairs"))
+        # The seed of the sentence is the one that the checks of a run want.
+        self.assertEqual(str(exact_of(made[SENTENCE][1], SENTENCE)), set_up.SEED)
+        self.assertIsNone(exact_of("sample/methods", "taken three at a time"))
+        self.assertIsNone(exact_of("sample/methods", SENTENCE))
+        self.assertIsNone(exact_of("limits/0", SENTENCE))
+        self.assertFalse(printed_is("0", None))
+        # A place in a list is a plain number, counted from 0.
+        for key in ("limits/-1", "limits/02", "limits/two", "limits/99"):
             with self.subTest(key=key):
-                self.assertTrue(printed_is(printed, value_at(key)),
-                                "%r is printed for %s, which holds %r"
-                                % (printed, key, value_at(key)))
+                with self.assertRaises((KeyError, IndexError)):
+                    value_at(key)
 
     def test_the_comparison_itself(self):
         self.assertTrue(printed_is("19,200", 19200))
@@ -300,6 +349,8 @@ class SecondCount(unittest.TestCase):
         self.assertEqual(len(self.cells), value_at("sample/cells"))
         self.assertEqual({len(names) for names in self.cells.values()},
                          {value_at("sample/methods")})
+        self.assertEqual(len({model for model, _split in self.cells}), value_at("sample/models"))
+        self.assertEqual(len({split for _model, split in self.cells}), value_at("sample/splits"))
         runs = [name for names in self.cells.values() for name in names]
         self.assertEqual(len(runs), value_at("sample/runs"))
         self.assertEqual(sum(len(self.answers[name]) for name in runs),
@@ -335,10 +386,14 @@ class SecondCount(unittest.TestCase):
         self.assertEqual(sum(1 for a in answers
                              if a["n_tokens"] > value_at("inputs/long_limit_tokens")),
                          value_at("answers/over_512_tokens"))
-        self.assertEqual(sum(1 for a in answers if top(a["p32"]) == 0 and top(a["p512"]) != 0),
-                         pooled["count_clean_at_32_not_clean_at_512"])
-        self.assertEqual(sum(1 for a in answers if top(a["p32"]) != 0 and top(a["p512"]) == 0),
-                         pooled["count_not_clean_at_32_clean_at_512"])
+        hidden = sum(1 for a in answers if top(a["p32"]) == 0 and top(a["p512"]) != 0)
+        revealed = sum(1 for a in answers if top(a["p32"]) != 0 and top(a["p512"]) == 0)
+        self.assertEqual(hidden, pooled["count_clean_at_32_not_clean_at_512"])
+        self.assertEqual(revealed, pooled["count_not_clean_at_32_clean_at_512"])
+        self.assertAlmostEqual(hidden / len(answers),
+                               pooled["share_clean_at_32_not_clean_at_512"], delta=1e-15)
+        self.assertAlmostEqual(revealed / len(answers),
+                               pooled["share_not_clean_at_32_clean_at_512"], delta=1e-15)
         shifts = [math.fsum(a["p512"][0] - a["p32"][0] for a in self.answers[name])
                   / len(self.answers[name]) for name in runs]
         low, high = value_at("cut_by_run/mean_paired_difference_lowest_and_highest_run")
@@ -418,13 +473,14 @@ class LayOut(Scratch):
         line = [text for text in printed.getvalue().splitlines()
                 if text.startswith("count again:")][0]
         words = shlex.split(line.split(":", 1)[1])
-        self.assertEqual(words[:3] + words[4:7] + words[9:],
-                         ["python3", "-I", "-B", "|", "python3", "-I", "--count"])
+        self.assertEqual(words[:3] + words[4:12] + words[14:],
+                         ["(python3", "-I", "-B", "||", "test", "$?", "-eq", "1)", "|",
+                          "python3", "-I", "--count"])
         self.assertEqual(words[3], os.path.join(work, "count", set_up.SCRIPTS,
                                                 "check_results.py"))
         self.assertTrue(os.path.isfile(words[3]))
-        self.assertTrue(os.path.samefile(words[7], os.path.join(HERE, "set_up.py")))
-        self.assertEqual(words[8], work)
+        self.assertTrue(os.path.samefile(words[12], os.path.join(HERE, "set_up.py")))
+        self.assertEqual(words[13], work)
 
     def test_every_command_finds_the_same_work_folder(self):
         # Named through a link and back up: the folder that is filled is the one that the
@@ -727,8 +783,8 @@ class MadeUp(Scratch):
         with contextlib.redirect_stdout(io.StringIO()) as printed, \
                 mock.patch.object(set_up, "HERE", self.here):
             self.assertEqual(set_up.main([self.work, "--check-fetch"]), 1)
-        self.assertIn("5 records of files that are missing, changed or recorded twice were "
-                      "taken out", printed.getvalue())
+        self.assertIn("5 entries were taken out of the fetch's own record, the surplus ones "
+                      "and those for missing or changed files", printed.getvalue())
         with open(os.path.join(data, "manifest.json"), "r", encoding="utf-8") as handle:
             kept = [(e["name"], e["file"]) for e in json.load(handle)["entries"]]
         self.assertEqual(sorted(kept), sorted(key for key in self.files

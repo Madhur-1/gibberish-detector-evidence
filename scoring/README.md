@@ -1,10 +1,10 @@
 # How is the gibberish or fluency score computed?
 
-The classifier `madhurjindal/autonlp-Gibberish-Detector-492513457` returns four probabilities for a text: clean, mild gibberish, noise and word salad. The 61 works in `../works.csv` use six conventions to turn them into a number or a decision. `gibberish_scoring.py` writes each convention down as small functions that name the source they follow.
+The classifier `madhurjindal/autonlp-Gibberish-Detector-492513457` returns four probabilities for a text: clean, mild gibberish, noise and word salad. Works turn them into a number or a decision by six conventions. `gibberish_scoring.py` writes each convention down as small functions that name the source they follow.
 
-The six names are the ones used in the `scoring_convention` column of `../works.csv`. That column also holds `not_stated`, for a work that does not say, and `none`, for a work that does not run the model.
+The six names are the ones used in the `scoring_convention` column of `../works.csv`. They cover 49 of its 61 works. Of the other 12, 9 state no rule (`not_stated`) and 3 do not run the model (`none`).
 
-Tools have rules beyond these six. Two of them are named under "Not covered".
+Tools have rules beyond these six. Three of them are named under "Not covered".
 
 ## The six conventions
 
@@ -46,9 +46,13 @@ One vector, two verdicts: LLM Guard passes the first text and Guardrails AI fail
 
 ## Tests
 
+From this folder:
+
 ```
 python3 test_gibberish_scoring.py
 ```
+
+From the folder above it: `python3 -I -B -m unittest discover -s scoring`.
 
 144 tests, standard library only, no model run. They hold:
 
@@ -62,7 +66,7 @@ python3 test_gibberish_scoring.py
 python3 check_upstream.py --fetch
 ```
 
-An opt-in check, off by default because it fetches. It downloads four files of LLM Guard and Guardrails AI from `raw.githubusercontent.com` at the pinned commits and checks each against a recorded SHA-256. Then it compares the defaults in those files with the constants and the function defaults here, and runs the tools' own functions against this code on about 610,000 cases, with thresholds passed in and with every default left in place. It keeps none of their code and writes nothing to disk. Without `--fetch` it only prints what it would fetch.
+An opt-in check, off by default because it fetches. Run it from this folder too. In plain words: it downloads four source files of the two tools, each pinned to a full commit and checked by SHA-256 before use, and runs eight of their definitions on your machine. The files are those of LLM Guard and Guardrails AI on `raw.githubusercontent.com`. Then it compares the defaults in those files with the constants and the function defaults here, and runs the tools' own functions against this code on about 610,000 cases, with thresholds passed in and with every default left in place. It keeps none of their code and writes nothing to disk. Without `--fetch` it only prints what it would fetch.
 
 ## What the code does not do
 
@@ -81,4 +85,5 @@ An opt-in check, off by default because it fetches. It downloads four files of L
 - LLM Guard at other tags. The functions follow tag v0.3.16 only, read in the repository. The package files on PyPI were not opened. It is the first tag with this risk score: at tag v0.3.15 valid text gets 0.0 and flagged text gets 1.0. The prompt default was 0.7 at tags v0.3.10 and v0.3.12, and it is 0.97 from tag v0.3.13 on.
 - The rule of RagaAI LLM Hub. Its score is 0 when the most likely label is clean, and that label's probability otherwise. A prompt fails when the score is at or above 0.5 (`raga-ai-hub/raga-llm-hub` at commit `4ad51d58d007bb1bea04a0e871e58ad9150169ee`: `src/raga_llm_hub/guardrails/gibberish.py` L14, L36-39 and L45).
 - The rule of UltraGuard. It forms the score as LLM Guard does, but rounds it to four decimals, not two, and its default threshold is 0.9 for prompts and for outputs (release 0.1.5 on PyPI, source archive: `ultraguard/scanner/scanners/input/gibberish.py` L53, L125-128 and L134; `ultraguard/scanner/scanners/output/gibberish.py` L32). So `llm_guard_rule` with a threshold of 0.9 can give another verdict at a rounding edge. Its risk score was not read.
+- The rule of the Infosys Responsible AI Toolkit. It takes the most likely label and its probability, rounded to two decimals: of the whole text up to 500 tokens, and of each sentence of a longer text. For a longer text it then picks one sentence: the first with the most severe gibberish label among the sentences with a probability of 0.7 or more, or else the sentence with the highest probability. The text fails only when the label of the whole text, or of that sentence, is noise and its rounded probability is above the threshold, which is 0.7 in the settings of the toolkit's own front end; the server has no default (`Infosys/Infosys-Responsible-AI-Toolkit` at commit `07768eaf74290401e9499f6bb64ab9e0dfbedb37`: `responsible-ai-moderationmodel/src/service/gibberish_service.py` L65, L70-78 and L81-103; `responsible-ai-moderationlayer/src/service/service.py` L850-852 and L1012; `responsible-ai-mfe/src/app/fm-moderation/fm-moderation.component.ts` L1907-1925 and L1969-1977). Read, not run.
 - The rules and thresholds of other works and tools. Only the six conventions in the table are written down. Where a work or a tool calls LLM Guard or Guardrails AI with its own threshold, pass that threshold to the function.

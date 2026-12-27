@@ -4,7 +4,7 @@ The classifier madhurjindal/autonlp-Gibberish-Detector-492513457 returns four
 probabilities for a text. The 61 works that the study lists use six
 conventions to turn them into a number or a decision. This file writes each
 convention down as small functions, and each of them names the source it
-follows. Tools have rules beyond these six: the README names two that are
+follows. Tools have rules beyond these six: the README names three that are
 not covered.
 
 Input. The classifier's output for one text: four probabilities in the label

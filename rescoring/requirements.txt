@@ -1,0 +1,15 @@
+# Package versions for steps 2, 4 and 5 of the re-scoring. See "How to run it again" in
+# ../README.md. Python 3.12.13 was used.
+#
+# These six are the versions that results.json records for the study's own run.
+torch==2.15.0
+transformers==5.20.2
+tokenizers==0.23.3
+numpy==2.5.5
+scipy==1.18.1
+nltk==3.10.4
+# These three are recorded nowhere else. They are the versions of the check run of
+# 2026-12-27, from a fresh clone, which gave every shipped score and result exactly.
+PyYAML==6.0.5
+huggingface_hub==2.8.0
+safetensors==0.8.0
