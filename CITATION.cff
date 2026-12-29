@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this collection, please cite the paper given under preferred-citation."
+title: "Gibberish Detector: where it is cited and used"
+type: dataset
+abstract: >-
+  A list of public works, tools and code repositories that cite or run the Hugging Face
+  model madhurjindal/autonlp-Gibberish-Detector-492513457. It is the data release of the
+  paper "Gibberish Detector: High-Accuracy Text Classification Model". The compilation is
+  under CC BY 4.0 and the code is under the MIT licence: LICENSE_NOTE.md says what each
+  covers.
+authors:
+  - given-names: Madhur
+    family-names: Jindal
+version: "0.2.1"
+date-released: "2026-12-29"
+repository-code: "https://github.com/Madhur-1/gibberish-detector-evidence"
+preferred-citation:
+  type: generic
+  title: "Gibberish Detector: High-Accuracy Text Classification Model"
+  authors:
+    - given-names: Madhur
+      family-names: Jindal
+  year: 2026
+  doi: "10.48550/arXiv.2612.44778"
+  url: "https://arxiv.org/abs/2612.44778"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.44778"
+      description: "The arXiv identifier of the paper"

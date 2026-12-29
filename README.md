@@ -1,6 +1,8 @@
 # Gibberish Detector: where it is cited and used
 
-Version 0.2. Evidence checked up to 2026-12-27. Each version has a tag of its name at https://github.com/Madhur-1/gibberish-detector-evidence: this one is `v0.2`.
+Version 0.2.1. Evidence checked up to 2026-12-27. Each version has a tag of its name at https://github.com/Madhur-1/gibberish-detector-evidence: this one is `v0.2.1`.
+
+New in version 0.2.1: the paper's arXiv reference under "How to cite", and the file `CITATION.cff`. No row and no column changed since version 0.2.
 
 New in version 0.2: four columns at the end of `works.csv` and `works.jsonl` (`paper_group`, `use_family`, `own_copy`, `earliest_version`), so that the paper's counts of confirmed works can be made from the rows, as far as the columns reach (see "Count again"); and pinned package versions and the expected output of each step of the re-scoring. Every column of version 0.1 is unchanged, in name and in value.
 
@@ -400,6 +402,8 @@ Please cite the paper:
 > Madhur Jindal. Gibberish Detector: High-Accuracy Text Classification Model. arXiv:2612.44778, 2026. https://arxiv.org/abs/2612.44778
 
 The BibTeX entry is on the model card: https://huggingface.co/madhurjindal/autonlp-Gibberish-Detector-492513457
+
+The file `CITATION.cff` holds the same reference: GitHub's "Cite this repository" button uses it.
 
 ## Licence
 
