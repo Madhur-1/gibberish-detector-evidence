@@ -397,9 +397,9 @@ For a correction, give the row `id`, the field and the right value, with the sou
 
 Please cite the paper:
 
-> Madhur Jindal. Gibberish Detector: High-Accuracy Text Classification Model.
+> Madhur Jindal. Gibberish Detector: High-Accuracy Text Classification Model. arXiv:2612.44778, 2026. https://arxiv.org/abs/2612.44778
 
-The arXiv identifier will be added here when the paper is posted.
+The BibTeX entry is on the model card: https://huggingface.co/madhurjindal/autonlp-Gibberish-Detector-492513457
 
 ## Licence
 
